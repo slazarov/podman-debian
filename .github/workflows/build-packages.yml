@@ -681,7 +681,7 @@ jobs:
 
       # Every distro is assembled into repo-output before this single Pages
       # deploy. The live repository is replaced in one step or not at all.
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
           path: repo-output/
 
